@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-11-28T04:40:18.017Z",
+ "obnovleno": "2026-11-28T14:02:21.004Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -591,6 +591,17 @@
    },
    {
     "mesto": 6,
+    "komanda": "Рубин",
+    "igry": 16,
+    "pobedy": 6,
+    "nichi": 6,
+    "porazheniya": 4,
+    "zabito": 20,
+    "propushcheno": 19,
+    "ochki": 24
+   },
+   {
+    "mesto": 7,
     "komanda": "Ростов",
     "igry": 15,
     "pobedy": 6,
@@ -599,17 +610,6 @@
     "zabito": 21,
     "propushcheno": 19,
     "ochki": 22
-   },
-   {
-    "mesto": 7,
-    "komanda": "Рубин",
-    "igry": 15,
-    "pobedy": 5,
-    "nichi": 6,
-    "porazheniya": 4,
-    "zabito": 17,
-    "propushcheno": 19,
-    "ochki": 21
    },
    {
     "mesto": 8,
@@ -691,12 +691,12 @@
    {
     "mesto": 15,
     "komanda": "Акрон",
-    "igry": 15,
+    "igry": 16,
     "pobedy": 2,
     "nichi": 6,
-    "porazheniya": 7,
+    "porazheniya": 8,
     "zabito": 17,
-    "propushcheno": 27,
+    "propushcheno": 30,
     "ochki": 12
    },
    {
@@ -714,17 +714,17 @@
   "statistika": {
    "bombardiry": [
     {
+     "imya": "Александр Соболев",
+     "komanda": "Зенит",
+     "goly": 11,
+     "penalti": 3,
+     "ahmat": false
+    },
+    {
      "imya": "Максим Глушенков",
      "komanda": "Зенит",
      "goly": 10,
      "penalti": 1,
-     "ahmat": false
-    },
-    {
-     "imya": "Александр Соболев",
-     "komanda": "Зенит",
-     "goly": 10,
-     "penalti": 3,
      "ahmat": false
     },
     {
@@ -856,7 +856,7 @@
     {
      "imya": "Александр Соболев",
      "komanda": "Зенит",
-     "ochki": 12,
+     "ochki": 13,
      "ahmat": false
     },
     {
@@ -935,12 +935,12 @@
    {
     "mesto": 3,
     "komanda": "ЦСКА",
-    "igry": 9,
+    "igry": 10,
     "pobedy": 5,
     "nichi": 3,
-    "porazheniya": 1,
+    "porazheniya": 2,
     "zabito": 14,
-    "propushcheno": 7,
+    "propushcheno": 8,
     "ochki": 18
    },
    {
@@ -956,6 +956,17 @@
    },
    {
     "mesto": 5,
+    "komanda": "Рубин",
+    "igry": 9,
+    "pobedy": 4,
+    "nichi": 2,
+    "porazheniya": 3,
+    "zabito": 13,
+    "propushcheno": 10,
+    "ochki": 14
+   },
+   {
+    "mesto": 6,
     "komanda": "Зенит",
     "igry": 7,
     "pobedy": 4,
@@ -966,7 +977,7 @@
     "ochki": 13
    },
    {
-    "mesto": 6,
+    "mesto": 7,
     "komanda": "Ростов",
     "igry": 6,
     "pobedy": 4,
@@ -977,7 +988,7 @@
     "ochki": 13
    },
    {
-    "mesto": 7,
+    "mesto": 8,
     "komanda": "Ахмат",
     "igry": 7,
     "pobedy": 3,
@@ -985,17 +996,6 @@
     "porazheniya": 2,
     "zabito": 12,
     "propushcheno": 9,
-    "ochki": 11
-   },
-   {
-    "mesto": 8,
-    "komanda": "Рубин",
-    "igry": 8,
-    "pobedy": 3,
-    "nichi": 2,
-    "porazheniya": 3,
-    "zabito": 10,
-    "propushcheno": 10,
     "ochki": 11
    },
    {
@@ -1091,13 +1091,13 @@
    {
     "mesto": 1,
     "komanda": "Зенит",
-    "igry": 8,
-    "pobedy": 6,
+    "igry": 9,
+    "pobedy": 7,
     "nichi": 0,
     "porazheniya": 2,
-    "zabito": 19,
+    "zabito": 20,
     "propushcheno": 9,
-    "ochki": 18
+    "ochki": 21
    },
    {
     "mesto": 2,
@@ -1256,20 +1256,20 @@
    {
     "mesto": 16,
     "komanda": "Акрон",
-    "igry": 8,
+    "igry": 9,
     "pobedy": 0,
     "nichi": 5,
-    "porazheniya": 3,
+    "porazheniya": 4,
     "zabito": 9,
-    "propushcheno": 12,
+    "propushcheno": 15,
     "ochki": 5
    }
   ],
   "forma": {
    "ЦСКА": [
-    "porazh",
     "pobeda",
     "nichya",
+    "porazh",
     "porazh",
     "porazh"
    ],
@@ -1295,8 +1295,8 @@
     "porazh"
    ],
    "Акрон": [
-    "nichya",
     "pobeda",
+    "porazh",
     "porazh",
     "porazh",
     "porazh"
@@ -1304,9 +1304,9 @@
    "Зенит": [
     "pobeda",
     "pobeda",
-    "pobeda",
     "nichya",
-    "porazh"
+    "porazh",
+    "pobeda"
    ],
    "Факел": [
     "pobeda",
@@ -1352,7 +1352,7 @@
    ],
    "Рубин": [
     "porazh",
-    "porazh",
+    "pobeda",
     "pobeda",
     "pobeda",
     "pobeda"
