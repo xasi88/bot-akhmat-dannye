@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-11-29T02:57:18.640Z",
+ "obnovleno": "2026-11-29T11:46:34.058Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -882,6 +882,12 @@
      "ahmat": false
     },
     {
+     "imya": "Хорди Томпсон",
+     "komanda": "Оренбург",
+     "ochki": 7,
+     "ahmat": false
+    },
+    {
      "imya": "Лечи Садулаев",
      "komanda": "Ахмат",
      "ochki": 7,
@@ -896,12 +902,6 @@
     {
      "imya": "Иван Олейников",
      "komanda": "ЦСКА",
-     "ochki": 7,
-     "ahmat": false
-    },
-    {
-     "imya": "Энрике Педро",
-     "komanda": "Зенит",
      "ochki": 7,
      "ahmat": false
     }
@@ -998,6 +998,17 @@
    },
    {
     "mesto": 9,
+    "komanda": "Оренбург",
+    "igry": 9,
+    "pobedy": 2,
+    "nichi": 5,
+    "porazheniya": 2,
+    "zabito": 10,
+    "propushcheno": 10,
+    "ochki": 11
+   },
+   {
+    "mesto": 10,
     "komanda": "Балтика",
     "igry": 9,
     "pobedy": 3,
@@ -1006,17 +1017,6 @@
     "zabito": 9,
     "propushcheno": 10,
     "ochki": 11
-   },
-   {
-    "mesto": 10,
-    "komanda": "Оренбург",
-    "igry": 8,
-    "pobedy": 2,
-    "nichi": 4,
-    "porazheniya": 2,
-    "zabito": 9,
-    "propushcheno": 9,
-    "ochki": 10
    },
    {
     "mesto": 11,
@@ -1220,6 +1220,17 @@
    },
    {
     "mesto": 13,
+    "komanda": "Родина",
+    "igry": 9,
+    "pobedy": 2,
+    "nichi": 1,
+    "porazheniya": 6,
+    "zabito": 6,
+    "propushcheno": 16,
+    "ochki": 7
+   },
+   {
+    "mesto": 14,
     "komanda": "Факел",
     "igry": 7,
     "pobedy": 2,
@@ -1230,7 +1241,7 @@
     "ochki": 6
    },
    {
-    "mesto": 14,
+    "mesto": 15,
     "komanda": "Ахмат",
     "igry": 9,
     "pobedy": 1,
@@ -1238,17 +1249,6 @@
     "porazheniya": 5,
     "zabito": 6,
     "propushcheno": 12,
-    "ochki": 6
-   },
-   {
-    "mesto": 15,
-    "komanda": "Родина",
-    "igry": 8,
-    "pobedy": 2,
-    "nichi": 0,
-    "porazheniya": 6,
-    "zabito": 5,
-    "propushcheno": 15,
     "ochki": 6
    },
    {
@@ -1328,11 +1328,11 @@
     "nichya"
    ],
    "Родина": [
-    "nichya",
     "pobeda",
     "pobeda",
     "porazh",
-    "porazh"
+    "porazh",
+    "nichya"
    ],
    "Локомотив": [
     "nichya",
@@ -1363,11 +1363,11 @@
     "nichya"
    ],
    "Оренбург": [
-    "nichya",
     "pobeda",
     "nichya",
     "porazh",
-    "porazh"
+    "porazh",
+    "nichya"
    ],
    "Ростов": [
     "nichya",
