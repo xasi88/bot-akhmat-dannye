@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-11-30T12:10:41.792Z",
+ "obnovleno": "2026-12-01T03:01:11.822Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -557,13 +557,13 @@
    {
     "mesto": 3,
     "komanda": "Спартак",
-    "igry": 15,
+    "igry": 16,
     "pobedy": 9,
-    "nichi": 3,
+    "nichi": 4,
     "porazheniya": 3,
     "zabito": 28,
     "propushcheno": 12,
-    "ochki": 30
+    "ochki": 31
    },
    {
     "mesto": 4,
@@ -700,13 +700,13 @@
    {
     "mesto": 16,
     "komanda": "Факел",
-    "igry": 15,
+    "igry": 16,
     "pobedy": 2,
-    "nichi": 3,
+    "nichi": 4,
     "porazheniya": 10,
     "zabito": 11,
     "propushcheno": 23,
-    "ochki": 9
+    "ochki": 10
    }
   ],
   "statistika": {
@@ -796,14 +796,14 @@
      "ahmat": false
     },
     {
-     "imya": "Коста Маркиньос",
-     "komanda": "Спартак",
+     "imya": "Роберто Кристиан Краснодар",
+     "komanda": "Краснодар",
      "peredachi": 4,
      "ahmat": false
     },
     {
-     "imya": "Роберто Кристиан Краснодар",
-     "komanda": "Краснодар",
+     "imya": "Коста Маркиньос",
+     "komanda": "Спартак",
      "peredachi": 4,
      "ahmat": false
     },
@@ -1076,13 +1076,13 @@
    {
     "mesto": 16,
     "komanda": "Факел",
-    "igry": 8,
+    "igry": 9,
     "pobedy": 0,
-    "nichi": 3,
+    "nichi": 4,
     "porazheniya": 5,
     "zabito": 4,
     "propushcheno": 13,
-    "ochki": 3
+    "ochki": 4
    }
   ],
   "vgostyah": [
@@ -1133,13 +1133,13 @@
    {
     "mesto": 5,
     "komanda": "Спартак",
-    "igry": 7,
+    "igry": 8,
     "pobedy": 3,
-    "nichi": 2,
+    "nichi": 3,
     "porazheniya": 2,
     "zabito": 11,
     "propushcheno": 8,
-    "ochki": 11
+    "ochki": 12
    },
    {
     "mesto": 6,
@@ -1307,11 +1307,11 @@
     "pobeda"
    ],
    "Факел": [
+    "porazh",
+    "porazh",
+    "porazh",
     "pobeda",
-    "porazh",
-    "porazh",
-    "porazh",
-    "pobeda"
+    "nichya"
    ],
    "Динамо Мх": [
     "porazh",
@@ -1321,10 +1321,10 @@
     "porazh"
    ],
    "Спартак": [
-    "pobeda",
     "porazh",
     "pobeda",
     "pobeda",
+    "nichya",
     "nichya"
    ],
    "Родина": [
