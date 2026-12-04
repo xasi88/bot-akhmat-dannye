@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-12-04T09:53:53.523Z",
+ "obnovleno": "2026-12-04T18:54:52.110Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -623,13 +623,13 @@
    {
     "mesto": 9,
     "komanda": "Крылья Советов",
-    "igry": 16,
-    "pobedy": 4,
+    "igry": 17,
+    "pobedy": 5,
     "nichi": 7,
     "porazheniya": 5,
-    "zabito": 19,
-    "propushcheno": 23,
-    "ochki": 19
+    "zabito": 21,
+    "propushcheno": 24,
+    "ochki": 22
    },
    {
     "mesto": 10,
@@ -667,12 +667,12 @@
    {
     "mesto": 13,
     "komanda": "Динамо Мх",
-    "igry": 16,
+    "igry": 17,
     "pobedy": 5,
     "nichi": 2,
-    "porazheniya": 9,
-    "zabito": 19,
-    "propushcheno": 29,
+    "porazheniya": 10,
+    "zabito": 20,
+    "propushcheno": 31,
     "ochki": 17
    },
    {
@@ -1032,12 +1032,12 @@
    {
     "mesto": 12,
     "komanda": "Динамо Мх",
-    "igry": 7,
+    "igry": 8,
     "pobedy": 2,
     "nichi": 2,
-    "porazheniya": 3,
-    "zabito": 7,
-    "propushcheno": 10,
+    "porazheniya": 4,
+    "zabito": 8,
+    "propushcheno": 12,
     "ochki": 8
    },
    {
@@ -1110,6 +1110,17 @@
    },
    {
     "mesto": 3,
+    "komanda": "Крылья Советов",
+    "igry": 8,
+    "pobedy": 3,
+    "nichi": 4,
+    "porazheniya": 1,
+    "zabito": 12,
+    "propushcheno": 9,
+    "ochki": 13
+   },
+   {
+    "mesto": 4,
     "komanda": "Динамо М",
     "igry": 8,
     "pobedy": 4,
@@ -1120,7 +1131,7 @@
     "ochki": 13
    },
    {
-    "mesto": 4,
+    "mesto": 5,
     "komanda": "Балтика",
     "igry": 7,
     "pobedy": 3,
@@ -1131,7 +1142,7 @@
     "ochki": 12
    },
    {
-    "mesto": 5,
+    "mesto": 6,
     "komanda": "Спартак",
     "igry": 8,
     "pobedy": 3,
@@ -1142,7 +1153,7 @@
     "ochki": 12
    },
    {
-    "mesto": 6,
+    "mesto": 7,
     "komanda": "Локомотив",
     "igry": 8,
     "pobedy": 3,
@@ -1150,17 +1161,6 @@
     "porazheniya": 4,
     "zabito": 12,
     "propushcheno": 10,
-    "ochki": 10
-   },
-   {
-    "mesto": 7,
-    "komanda": "Крылья Советов",
-    "igry": 7,
-    "pobedy": 2,
-    "nichi": 4,
-    "porazheniya": 1,
-    "zabito": 10,
-    "propushcheno": 8,
     "ochki": 10
    },
    {
@@ -1286,11 +1286,11 @@
     "nichya"
    ],
    "Крылья Советов": [
-    "pobeda",
     "porazh",
     "pobeda",
     "porazh",
-    "nichya"
+    "nichya",
+    "pobeda"
    ],
    "Акрон": [
     "pobeda",
@@ -1315,9 +1315,9 @@
    ],
    "Динамо Мх": [
     "porazh",
-    "porazh",
     "pobeda",
     "nichya",
+    "porazh",
     "porazh"
    ],
    "Спартак": [
