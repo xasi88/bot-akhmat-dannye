@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-12-05T01:41:51.367Z",
+ "obnovleno": "2026-12-05T10:30:00.320Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -1020,6 +1020,17 @@
    },
    {
     "mesto": 11,
+    "komanda": "Акрон",
+    "igry": 8,
+    "pobedy": 3,
+    "nichi": 1,
+    "porazheniya": 4,
+    "zabito": 9,
+    "propushcheno": 15,
+    "ochki": 10
+   },
+   {
+    "mesto": 12,
     "komanda": "Крылья Советов",
     "igry": 9,
     "pobedy": 2,
@@ -1030,7 +1041,7 @@
     "ochki": 9
    },
    {
-    "mesto": 12,
+    "mesto": 13,
     "komanda": "Динамо Мх",
     "igry": 8,
     "pobedy": 2,
@@ -1041,7 +1052,7 @@
     "ochki": 8
    },
    {
-    "mesto": 13,
+    "mesto": 14,
     "komanda": "Локомотив",
     "igry": 8,
     "pobedy": 1,
@@ -1049,17 +1060,6 @@
     "porazheniya": 3,
     "zabito": 7,
     "propushcheno": 12,
-    "ochki": 7
-   },
-   {
-    "mesto": 14,
-    "komanda": "Акрон",
-    "igry": 7,
-    "pobedy": 2,
-    "nichi": 1,
-    "porazheniya": 4,
-    "zabito": 8,
-    "propushcheno": 15,
     "ochki": 7
    },
    {
@@ -1221,12 +1221,12 @@
    {
     "mesto": 13,
     "komanda": "Оренбург",
-    "igry": 7,
+    "igry": 8,
     "pobedy": 1,
     "nichi": 4,
-    "porazheniya": 2,
+    "porazheniya": 3,
     "zabito": 5,
-    "propushcheno": 7,
+    "propushcheno": 8,
     "ochki": 7
    },
    {
@@ -1293,11 +1293,11 @@
     "pobeda"
    ],
    "Акрон": [
-    "pobeda",
     "porazh",
     "porazh",
     "porazh",
-    "porazh"
+    "porazh",
+    "pobeda"
    ],
    "Зенит": [
     "pobeda",
@@ -1363,8 +1363,8 @@
     "nichya"
    ],
    "Оренбург": [
-    "pobeda",
     "nichya",
+    "porazh",
     "porazh",
     "porazh",
     "porazh"
