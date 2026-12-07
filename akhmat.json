@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-12-06T17:46:40.442Z",
+ "obnovleno": "2026-12-07T00:04:27.701Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -559,6 +559,17 @@
    },
    {
     "mesto": 3,
+    "komanda": "Краснодар",
+    "igry": 17,
+    "pobedy": 8,
+    "nichi": 7,
+    "porazheniya": 2,
+    "zabito": 28,
+    "propushcheno": 20,
+    "ochki": 31
+   },
+   {
+    "mesto": 4,
     "komanda": "Спартак",
     "igry": 17,
     "pobedy": 9,
@@ -567,17 +578,6 @@
     "zabito": 29,
     "propushcheno": 15,
     "ochki": 31
-   },
-   {
-    "mesto": 4,
-    "komanda": "Краснодар",
-    "igry": 16,
-    "pobedy": 7,
-    "nichi": 7,
-    "porazheniya": 2,
-    "zabito": 27,
-    "propushcheno": 20,
-    "ochki": 28
    },
    {
     "mesto": 5,
@@ -593,12 +593,12 @@
    {
     "mesto": 6,
     "komanda": "Рубин",
-    "igry": 16,
+    "igry": 17,
     "pobedy": 6,
     "nichi": 6,
-    "porazheniya": 4,
+    "porazheniya": 5,
     "zabito": 20,
-    "propushcheno": 19,
+    "propushcheno": 20,
     "ochki": 24
    },
    {
