@@ -1,5 +1,5 @@
 {
- "obnovleno": "2026-12-11T01:54:48.497Z",
+ "obnovleno": "2026-12-11T17:58:22.263Z",
  "istochniki": {
   "rpl": "Матч ТВ",
   "kubok": "РФС"
@@ -636,6 +636,17 @@
    },
    {
     "mesto": 10,
+    "komanda": "Родина",
+    "igry": 17,
+    "pobedy": 5,
+    "nichi": 3,
+    "porazheniya": 9,
+    "zabito": 24,
+    "propushcheno": 34,
+    "ochki": 18
+   },
+   {
+    "mesto": 11,
     "komanda": "Локомотив",
     "igry": 17,
     "pobedy": 4,
@@ -643,17 +654,6 @@
     "porazheniya": 7,
     "zabito": 21,
     "propushcheno": 24,
-    "ochki": 18
-   },
-   {
-    "mesto": 11,
-    "komanda": "Оренбург",
-    "igry": 17,
-    "pobedy": 3,
-    "nichi": 9,
-    "porazheniya": 5,
-    "zabito": 16,
-    "propushcheno": 19,
     "ochki": 18
    },
    {
@@ -669,13 +669,13 @@
    },
    {
     "mesto": 13,
-    "komanda": "Родина",
+    "komanda": "Оренбург",
     "igry": 17,
-    "pobedy": 5,
-    "nichi": 3,
-    "porazheniya": 9,
-    "zabito": 24,
-    "propushcheno": 34,
+    "pobedy": 3,
+    "nichi": 9,
+    "porazheniya": 5,
+    "zabito": 16,
+    "propushcheno": 19,
     "ochki": 18
    },
    {
@@ -799,7 +799,7 @@
      "ahmat": false
     },
     {
-     "imya": "Роберто Кристиан Краснодар",
+     "imya": "Роберто Кристиан",
      "komanda": "Краснодар",
      "peredachi": 4,
      "ahmat": false
