@@ -1,16 +1,14 @@
 {
- "obnovleno": "2026-12-23T22:48:30.812Z",
+ "obnovleno": "2026-12-24T03:07:50.912Z",
  "istochniki": {
-  "rpl": "ESPN",
+  "rpl": "Матч ТВ",
   "kubok": "РФС"
  },
- "preduprezhdeniya": [
-  "Матч ТВ: https://matchtv.ru/football/rpl/table: fetch failed (UND_ERR_CONNECT_TIMEOUT). Взяли ESPN."
- ],
+ "preduprezhdeniya": [],
  "sleduyushchiy": {
-  "id": "rpl-espn-401879778",
+  "id": "rpl-552665072",
   "turnir": "РПЛ",
-  "etap": "",
+  "etap": "18 тур",
   "data": "2027-03-01",
   "vremya": "19:45",
   "doma": "Ахмат",
@@ -19,11 +17,11 @@
  },
  "poslednie": [
   {
-   "id": "rpl-espn-401879788",
+   "id": "rpl-552665063",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "17 тур",
    "data": "2026-12-05",
-   "vremya": "19:45",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Локомотив",
    "schet": [
@@ -32,11 +30,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879797",
+   "id": "rpl-552665062",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "16 тур",
    "data": "2026-11-28",
-   "vremya": "19:00",
+   "vremya": null,
    "doma": "Балтика",
    "vgostyah": "Ахмат",
    "schet": [
@@ -60,11 +58,11 @@
    "penalti": null
   },
   {
-   "id": "rpl-espn-401879803",
+   "id": "rpl-552665054",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "15 тур",
    "data": "2026-11-21",
-   "vremya": "19:45",
+   "vremya": null,
    "doma": "ЦСКА",
    "vgostyah": "Ахмат",
    "schet": [
@@ -73,11 +71,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879810",
+   "id": "rpl-552665046",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "14 тур",
    "data": "2026-11-07",
-   "vremya": "16:30",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Родина",
    "schet": [
@@ -88,11 +86,11 @@
  ],
  "matchi": [
   {
-   "id": "rpl-espn-401879916",
+   "id": "rpl-552664936",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "1 тур",
    "data": "2026-07-26",
-   "vremya": "17:00",
+   "vremya": null,
    "doma": "Локомотив",
    "vgostyah": "Ахмат",
    "schet": [
@@ -101,11 +99,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879907",
+   "id": "rpl-552664943",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "2 тур",
    "data": "2026-08-02",
-   "vremya": "20:30",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Спартак",
    "schet": [
@@ -132,11 +130,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879896",
+   "id": "rpl-552664951",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "3 тур",
    "data": "2026-08-10",
-   "vremya": "19:30",
+   "vremya": null,
    "doma": "Факел",
    "vgostyah": "Ахмат",
    "schet": [
@@ -145,11 +143,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879891",
+   "id": "rpl-552664962",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "4 тур",
    "data": "2026-08-15",
-   "vremya": "20:45",
+   "vremya": null,
    "doma": "Краснодар",
    "vgostyah": "Ахмат",
    "schet": [
@@ -173,11 +171,11 @@
    "penalti": null
   },
   {
-   "id": "rpl-espn-401879881",
+   "id": "rpl-552664973",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "5 тур",
    "data": "2026-08-22",
-   "vremya": "18:00",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Ростов",
    "schet": [
@@ -186,11 +184,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879876",
+   "id": "rpl-552664979",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "6 тур",
    "data": "2026-08-29",
-   "vremya": "20:00",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Крылья Советов",
    "schet": [
@@ -214,11 +212,11 @@
    "penalti": null
   },
   {
-   "id": "rpl-espn-401879865",
+   "id": "rpl-552664983",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "7 тур",
    "data": "2026-09-07",
-   "vremya": "19:30",
+   "vremya": null,
    "doma": "Рубин",
    "vgostyah": "Ахмат",
    "schet": [
@@ -227,11 +225,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879859",
+   "id": "rpl-552664993",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "8 тур",
    "data": "2026-09-13",
-   "vremya": "14:30",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Динамо Мх",
    "schet": [
@@ -240,11 +238,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879848",
+   "id": "rpl-552665000",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "9 тур",
    "data": "2026-09-17",
-   "vremya": "18:30",
+   "vremya": null,
    "doma": "Акрон",
    "vgostyah": "Ахмат",
    "schet": [
@@ -253,11 +251,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879843",
+   "id": "rpl-552665007",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "10 тур",
    "data": "2026-10-11",
-   "vremya": "14:00",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Балтика",
    "schet": [
@@ -281,11 +279,11 @@
    "penalti": null
   },
   {
-   "id": "rpl-espn-401879832",
+   "id": "rpl-552665020",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "11 тур",
    "data": "2026-10-18",
-   "vremya": "14:00",
+   "vremya": null,
    "doma": "Зенит",
    "vgostyah": "Ахмат",
    "schet": [
@@ -294,11 +292,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879829",
+   "id": "rpl-552665024",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "12 тур",
    "data": "2026-10-23",
-   "vremya": "19:30",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Оренбург",
    "schet": [
@@ -325,11 +323,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879823",
+   "id": "rpl-552665038",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "13 тур",
    "data": "2026-10-31",
-   "vremya": "17:30",
+   "vremya": null,
    "doma": "Динамо М",
    "vgostyah": "Ахмат",
    "schet": [
@@ -338,11 +336,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879810",
+   "id": "rpl-552665046",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "14 тур",
    "data": "2026-11-07",
-   "vremya": "16:30",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Родина",
    "schet": [
@@ -351,11 +349,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879803",
+   "id": "rpl-552665054",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "15 тур",
    "data": "2026-11-21",
-   "vremya": "19:45",
+   "vremya": null,
    "doma": "ЦСКА",
    "vgostyah": "Ахмат",
    "schet": [
@@ -379,11 +377,11 @@
    "penalti": null
   },
   {
-   "id": "rpl-espn-401879797",
+   "id": "rpl-552665062",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "16 тур",
    "data": "2026-11-28",
-   "vremya": "19:00",
+   "vremya": null,
    "doma": "Балтика",
    "vgostyah": "Ахмат",
    "schet": [
@@ -392,11 +390,11 @@
    ]
   },
   {
-   "id": "rpl-espn-401879788",
+   "id": "rpl-552665063",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "17 тур",
    "data": "2026-12-05",
-   "vremya": "19:45",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Локомотив",
    "schet": [
@@ -405,9 +403,9 @@
    ]
   },
   {
-   "id": "rpl-espn-401879778",
+   "id": "rpl-552665072",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "18 тур",
    "data": "2027-03-01",
    "vremya": "19:45",
    "doma": "Ахмат",
@@ -415,9 +413,9 @@
    "schet": null
   },
   {
-   "id": "rpl-espn-401879771",
+   "id": "rpl-552665081",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "19 тур",
    "data": "2027-03-07",
    "vremya": "20:00",
    "doma": "Ахмат",
@@ -425,9 +423,9 @@
    "schet": null
   },
   {
-   "id": "rpl-espn-401879766",
+   "id": "rpl-552665092",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "20 тур",
    "data": "2027-03-14",
    "vremya": "19:30",
    "doma": "Спартак",
@@ -435,9 +433,9 @@
    "schet": null
   },
   {
-   "id": "rpl-espn-401879759",
+   "id": "rpl-552665102",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "21 тур",
    "data": "2027-03-20",
    "vremya": "13:00",
    "doma": "Крылья Советов",
@@ -445,91 +443,91 @@
    "schet": null
   },
   {
-   "id": "rpl-espn-401879747",
+   "id": "rpl-552665104",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-04-04",
-   "vremya": "21:00",
+   "etap": "22 тур",
+   "data": "2027-04-03",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Факел",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879737",
+   "id": "rpl-552665115",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-04-11",
-   "vremya": "21:00",
+   "etap": "23 тур",
+   "data": "2027-04-10",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Динамо М",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879733",
+   "id": "rpl-552665126",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-04-18",
-   "vremya": "21:00",
+   "etap": "24 тур",
+   "data": "2027-04-16",
+   "vremya": null,
    "doma": "Ростов",
    "vgostyah": "Ахмат",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879724",
+   "id": "rpl-552665128",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-04-25",
-   "vremya": "21:00",
+   "etap": "25 тур",
+   "data": "2027-04-23",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Зенит",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879716",
+   "id": "rpl-552665139",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-05-02",
-   "vremya": "21:00",
+   "etap": "26 тур",
+   "data": "2027-05-01",
+   "vremya": null,
    "doma": "Динамо Мх",
    "vgostyah": "Ахмат",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879704",
+   "id": "rpl-552665145",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-05-09",
-   "vremya": "21:00",
+   "etap": "27 тур",
+   "data": "2027-05-08",
+   "vremya": null,
    "doma": "Родина",
    "vgostyah": "Ахмат",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879700",
+   "id": "rpl-552665152",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-05-16",
-   "vremya": "21:00",
+   "etap": "28 тур",
+   "data": "2027-05-15",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "Краснодар",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879693",
+   "id": "rpl-552665164",
    "turnir": "РПЛ",
-   "etap": "",
-   "data": "2027-05-23",
-   "vremya": "21:00",
+   "etap": "29 тур",
+   "data": "2027-05-22",
+   "vremya": null,
    "doma": "Оренбург",
    "vgostyah": "Ахмат",
    "schet": null
   },
   {
-   "id": "rpl-espn-401879682",
+   "id": "rpl-552665171",
    "turnir": "РПЛ",
-   "etap": "",
+   "etap": "30 тур",
    "data": "2027-05-29",
-   "vremya": "21:00",
+   "vremya": null,
    "doma": "Ахмат",
    "vgostyah": "ЦСКА",
    "schet": null
@@ -638,6 +636,17 @@
    },
    {
     "mesto": 10,
+    "komanda": "Родина",
+    "igry": 17,
+    "pobedy": 5,
+    "nichi": 3,
+    "porazheniya": 9,
+    "zabito": 24,
+    "propushcheno": 34,
+    "ochki": 18
+   },
+   {
+    "mesto": 11,
     "komanda": "Локомотив",
     "igry": 17,
     "pobedy": 4,
@@ -645,17 +654,6 @@
     "porazheniya": 7,
     "zabito": 21,
     "propushcheno": 24,
-    "ochki": 18
-   },
-   {
-    "mesto": 11,
-    "komanda": "Оренбург",
-    "igry": 17,
-    "pobedy": 3,
-    "nichi": 9,
-    "porazheniya": 5,
-    "zabito": 16,
-    "propushcheno": 19,
     "ochki": 18
    },
    {
@@ -671,13 +669,13 @@
    },
    {
     "mesto": 13,
-    "komanda": "Родина",
+    "komanda": "Оренбург",
     "igry": 17,
-    "pobedy": 5,
-    "nichi": 3,
-    "porazheniya": 9,
-    "zabito": 24,
-    "propushcheno": 34,
+    "pobedy": 3,
+    "nichi": 9,
+    "porazheniya": 5,
+    "zabito": 16,
+    "propushcheno": 19,
     "ochki": 18
    },
    {
@@ -715,13 +713,283 @@
    }
   ],
   "statistika": {
-   "bombardiry": [],
-   "assistenty": [],
-   "glyas": []
+   "bombardiry": [
+    {
+     "imya": "Максим Глушенков",
+     "komanda": "Зенит",
+     "goly": 12,
+     "penalti": 1,
+     "ahmat": false
+    },
+    {
+     "imya": "Александр Соболев",
+     "komanda": "Зенит",
+     "goly": 12,
+     "penalti": 3,
+     "ahmat": false
+    },
+    {
+     "imya": "Константин Тюкавин",
+     "komanda": "Динамо М",
+     "goly": 8,
+     "penalti": 1,
+     "ahmat": false
+    },
+    {
+     "imya": "Джон Кордоба",
+     "komanda": "Краснодар",
+     "goly": 7,
+     "penalti": 0,
+     "ahmat": false
+    },
+    {
+     "imya": "Иван Обляков",
+     "komanda": "ЦСКА",
+     "goly": 7,
+     "penalti": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Кирилл Глебов",
+     "komanda": "ЦСКА",
+     "goly": 6,
+     "penalti": 0,
+     "ahmat": false
+    },
+    {
+     "imya": "Манфред Угальде",
+     "komanda": "Спартак",
+     "goly": 6,
+     "penalti": 0,
+     "ahmat": false
+    },
+    {
+     "imya": "Герман Онугха",
+     "komanda": "Родина",
+     "goly": 6,
+     "penalti": 1,
+     "ahmat": false
+    },
+    {
+     "imya": "Гамид Агаларов",
+     "komanda": "Динамо Мх",
+     "goly": 5,
+     "penalti": 0,
+     "ahmat": false
+    },
+    {
+     "imya": "Роза Луис Энрике",
+     "komanda": "Зенит",
+     "goly": 5,
+     "penalti": 0,
+     "ahmat": false
+    }
+   ],
+   "assistenty": [
+    {
+     "imya": "Энрике Педро",
+     "komanda": "Зенит",
+     "peredachi": 7,
+     "ahmat": false
+    },
+    {
+     "imya": "Максим Глушенков",
+     "komanda": "Зенит",
+     "peredachi": 5,
+     "ahmat": false
+    },
+    {
+     "imya": "Роберто Кристиан",
+     "komanda": "Краснодар",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Коста Маркиньос",
+     "komanda": "Спартак",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Иван Олейников",
+     "komanda": "ЦСКА",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Александр Соболев",
+     "komanda": "Зенит",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Артём Карпукас",
+     "komanda": "Зенит",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Данил Круговой",
+     "komanda": "ЦСКА",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Андрей Лангович",
+     "komanda": "Ростов",
+     "peredachi": 4,
+     "ahmat": false
+    },
+    {
+     "imya": "Иван Сергеев",
+     "komanda": "Динамо М",
+     "peredachi": 3,
+     "ahmat": false
+    }
+   ],
+   "glyas": [
+    {
+     "imya": "Максим Глушенков",
+     "komanda": "Зенит",
+     "ochki": 17,
+     "ahmat": false
+    },
+    {
+     "imya": "Александр Соболев",
+     "komanda": "Зенит",
+     "ochki": 16,
+     "ahmat": false
+    },
+    {
+     "imya": "Константин Тюкавин",
+     "komanda": "Динамо М",
+     "ochki": 10,
+     "ahmat": false
+    },
+    {
+     "imya": "Иван Обляков",
+     "komanda": "ЦСКА",
+     "ochki": 10,
+     "ahmat": false
+    },
+    {
+     "imya": "Джон Кордоба",
+     "komanda": "Краснодар",
+     "ochki": 8,
+     "ahmat": false
+    },
+    {
+     "imya": "Лечи Садулаев",
+     "komanda": "Ахмат",
+     "ochki": 8,
+     "ahmat": true
+    },
+    {
+     "imya": "Жоау Батчи",
+     "komanda": "Краснодар",
+     "ochki": 8,
+     "ahmat": false
+    },
+    {
+     "imya": "Олакунле Олусегун",
+     "komanda": "Ростов",
+     "ochki": 8,
+     "ahmat": false
+    },
+    {
+     "imya": "Герман Онугха",
+     "komanda": "Родина",
+     "ochki": 7,
+     "ahmat": false
+    },
+    {
+     "imya": "Кирилл Глебов",
+     "komanda": "ЦСКА",
+     "ochki": 7,
+     "ahmat": false
+    }
+   ]
   },
   "doma": [
    {
     "mesto": 1,
+    "komanda": "Динамо М",
+    "igry": 8,
+    "pobedy": 6,
+    "nichi": 2,
+    "porazheniya": 0,
+    "zabito": 15,
+    "propushcheno": 5,
+    "ochki": 20
+   },
+   {
+    "mesto": 2,
+    "komanda": "Спартак",
+    "igry": 9,
+    "pobedy": 6,
+    "nichi": 1,
+    "porazheniya": 2,
+    "zabito": 18,
+    "propushcheno": 7,
+    "ochki": 19
+   },
+   {
+    "mesto": 3,
+    "komanda": "ЦСКА",
+    "igry": 10,
+    "pobedy": 5,
+    "nichi": 3,
+    "porazheniya": 2,
+    "zabito": 15,
+    "propushcheno": 11,
+    "ochki": 18
+   },
+   {
+    "mesto": 4,
+    "komanda": "Краснодар",
+    "igry": 8,
+    "pobedy": 5,
+    "nichi": 2,
+    "porazheniya": 1,
+    "zabito": 14,
+    "propushcheno": 9,
+    "ochki": 17
+   },
+   {
+    "mesto": 5,
+    "komanda": "Зенит",
+    "igry": 8,
+    "pobedy": 4,
+    "nichi": 2,
+    "porazheniya": 2,
+    "zabito": 15,
+    "propushcheno": 10,
+    "ochki": 14
+   },
+   {
+    "mesto": 6,
+    "komanda": "Ростов",
+    "igry": 7,
+    "pobedy": 4,
+    "nichi": 2,
+    "porazheniya": 1,
+    "zabito": 11,
+    "propushcheno": 6,
+    "ochki": 14
+   },
+   {
+    "mesto": 7,
+    "komanda": "Рубин",
+    "igry": 9,
+    "pobedy": 4,
+    "nichi": 2,
+    "porazheniya": 3,
+    "zabito": 13,
+    "propushcheno": 10,
+    "ochki": 14
+   },
+   {
+    "mesto": 8,
     "komanda": "Ахмат",
     "igry": 8,
     "pobedy": 3,
@@ -732,108 +1000,251 @@
     "ochki": 12
    },
    {
-    "mesto": 2,
-    "komanda": "Акрон",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 2,
-    "propushcheno": 0,
-    "ochki": 3
-   },
-   {
-    "mesto": 3,
-    "komanda": "Динамо М",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 2,
-    "propushcheno": 0,
-    "ochki": 3
-   },
-   {
-    "mesto": 4,
-    "komanda": "Зенит",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 3,
-    "propushcheno": 2,
-    "ochki": 3
-   },
-   {
-    "mesto": 5,
-    "komanda": "Балтика",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 1,
-    "propushcheno": 0,
-    "ochki": 3
-   },
-   {
-    "mesto": 6,
-    "komanda": "Краснодар",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 1,
-    "propushcheno": 0,
-    "ochki": 3
-   },
-   {
-    "mesto": 7,
-    "komanda": "Локомотив",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 1,
-    "propushcheno": 1,
-    "ochki": 1
-   },
-   {
-    "mesto": 8,
-    "komanda": "Рубин",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 1,
-    "propushcheno": 1,
-    "ochki": 1
-   },
-   {
     "mesto": 9,
-    "komanda": "Факел",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 0,
-    "propushcheno": 0,
-    "ochki": 1
+    "komanda": "Балтика",
+    "igry": 9,
+    "pobedy": 3,
+    "nichi": 2,
+    "porazheniya": 4,
+    "zabito": 9,
+    "propushcheno": 10,
+    "ochki": 11
    },
    {
     "mesto": 10,
-    "komanda": "ЦСКА",
-    "igry": 1,
+    "komanda": "Оренбург",
+    "igry": 9,
+    "pobedy": 2,
+    "nichi": 4,
+    "porazheniya": 3,
+    "zabito": 10,
+    "propushcheno": 11,
+    "ochki": 10
+   },
+   {
+    "mesto": 11,
+    "komanda": "Родина",
+    "igry": 8,
+    "pobedy": 2,
+    "nichi": 3,
+    "porazheniya": 3,
+    "zabito": 17,
+    "propushcheno": 18,
+    "ochki": 9
+   },
+   {
+    "mesto": 12,
+    "komanda": "Крылья Советов",
+    "igry": 9,
+    "pobedy": 2,
+    "nichi": 3,
+    "porazheniya": 4,
+    "zabito": 9,
+    "propushcheno": 15,
+    "ochki": 9
+   },
+   {
+    "mesto": 13,
+    "komanda": "Динамо Мх",
+    "igry": 8,
+    "pobedy": 2,
+    "nichi": 2,
+    "porazheniya": 4,
+    "zabito": 8,
+    "propushcheno": 12,
+    "ochki": 8
+   },
+   {
+    "mesto": 14,
+    "komanda": "Акрон",
+    "igry": 8,
+    "pobedy": 2,
+    "nichi": 2,
+    "porazheniya": 4,
+    "zabito": 9,
+    "propushcheno": 16,
+    "ochki": 8
+   },
+   {
+    "mesto": 15,
+    "komanda": "Локомотив",
+    "igry": 8,
+    "pobedy": 1,
+    "nichi": 4,
+    "porazheniya": 3,
+    "zabito": 7,
+    "propushcheno": 12,
+    "ochki": 7
+   },
+   {
+    "mesto": 16,
+    "komanda": "Факел",
+    "igry": 10,
     "pobedy": 0,
-    "nichi": 0,
-    "porazheniya": 1,
-    "zabito": 1,
-    "propushcheno": 2,
-    "ochki": 0
+    "nichi": 5,
+    "porazheniya": 5,
+    "zabito": 6,
+    "propushcheno": 15,
+    "ochki": 5
    }
   ],
   "vgostyah": [
    {
     "mesto": 1,
+    "komanda": "Зенит",
+    "igry": 9,
+    "pobedy": 7,
+    "nichi": 0,
+    "porazheniya": 2,
+    "zabito": 23,
+    "propushcheno": 10,
+    "ochki": 21
+   },
+   {
+    "mesto": 2,
+    "komanda": "Динамо М",
+    "igry": 9,
+    "pobedy": 5,
+    "nichi": 1,
+    "porazheniya": 3,
+    "zabito": 12,
+    "propushcheno": 10,
+    "ochki": 16
+   },
+   {
+    "mesto": 3,
+    "komanda": "Краснодар",
+    "igry": 9,
+    "pobedy": 3,
+    "nichi": 5,
+    "porazheniya": 1,
+    "zabito": 14,
+    "propushcheno": 11,
+    "ochki": 14
+   },
+   {
+    "mesto": 4,
+    "komanda": "Балтика",
+    "igry": 8,
+    "pobedy": 3,
+    "nichi": 4,
+    "porazheniya": 1,
+    "zabito": 12,
+    "propushcheno": 6,
+    "ochki": 13
+   },
+   {
+    "mesto": 5,
+    "komanda": "Крылья Советов",
+    "igry": 8,
+    "pobedy": 3,
+    "nichi": 4,
+    "porazheniya": 1,
+    "zabito": 12,
+    "propushcheno": 9,
+    "ochki": 13
+   },
+   {
+    "mesto": 6,
+    "komanda": "Спартак",
+    "igry": 8,
+    "pobedy": 3,
+    "nichi": 3,
+    "porazheniya": 2,
+    "zabito": 11,
+    "propushcheno": 8,
+    "ochki": 12
+   },
+   {
+    "mesto": 7,
+    "komanda": "Локомотив",
+    "igry": 9,
+    "pobedy": 3,
+    "nichi": 2,
+    "porazheniya": 4,
+    "zabito": 14,
+    "propushcheno": 12,
+    "ochki": 11
+   },
+   {
+    "mesto": 8,
+    "komanda": "Ростов",
+    "igry": 10,
+    "pobedy": 2,
+    "nichi": 4,
+    "porazheniya": 4,
+    "zabito": 13,
+    "propushcheno": 16,
+    "ochki": 10
+   },
+   {
+    "mesto": 9,
+    "komanda": "Рубин",
+    "igry": 8,
+    "pobedy": 2,
+    "nichi": 4,
+    "porazheniya": 2,
+    "zabito": 7,
+    "propushcheno": 10,
+    "ochki": 10
+   },
+   {
+    "mesto": 10,
+    "komanda": "Динамо Мх",
+    "igry": 9,
+    "pobedy": 3,
+    "nichi": 0,
+    "porazheniya": 6,
+    "zabito": 12,
+    "propushcheno": 19,
+    "ochki": 9
+   },
+   {
+    "mesto": 11,
+    "komanda": "Родина",
+    "igry": 9,
+    "pobedy": 3,
+    "nichi": 0,
+    "porazheniya": 6,
+    "zabito": 7,
+    "propushcheno": 16,
+    "ochki": 9
+   },
+   {
+    "mesto": 12,
+    "komanda": "Оренбург",
+    "igry": 8,
+    "pobedy": 1,
+    "nichi": 5,
+    "porazheniya": 2,
+    "zabito": 6,
+    "propushcheno": 8,
+    "ochki": 8
+   },
+   {
+    "mesto": 13,
+    "komanda": "ЦСКА",
+    "igry": 7,
+    "pobedy": 2,
+    "nichi": 2,
+    "porazheniya": 3,
+    "zabito": 13,
+    "propushcheno": 18,
+    "ochki": 8
+   },
+   {
+    "mesto": 14,
+    "komanda": "Факел",
+    "igry": 7,
+    "pobedy": 2,
+    "nichi": 0,
+    "porazheniya": 5,
+    "zabito": 7,
+    "propushcheno": 10,
+    "ochki": 6
+   },
+   {
+    "mesto": 15,
     "komanda": "Ахмат",
     "igry": 9,
     "pobedy": 1,
@@ -844,97 +1255,93 @@
     "ochki": 6
    },
    {
-    "mesto": 2,
-    "komanda": "Спартак",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 2,
-    "propushcheno": 1,
-    "ochki": 3
-   },
-   {
-    "mesto": 3,
-    "komanda": "Оренбург",
-    "igry": 1,
-    "pobedy": 1,
-    "nichi": 0,
-    "porazheniya": 0,
-    "zabito": 1,
-    "propushcheno": 0,
-    "ochki": 3
-   },
-   {
-    "mesto": 4,
-    "komanda": "Крылья Советов",
-    "igry": 1,
+    "mesto": 16,
+    "komanda": "Акрон",
+    "igry": 9,
     "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 3,
-    "propushcheno": 3,
-    "ochki": 1
-   },
-   {
-    "mesto": 5,
-    "komanda": "Локомотив",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 2,
-    "propushcheno": 2,
-    "ochki": 1
-   },
-   {
-    "mesto": 6,
-    "komanda": "Балтика",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 1,
-    "porazheniya": 0,
-    "zabito": 0,
-    "propushcheno": 0,
-    "ochki": 1
-   },
-   {
-    "mesto": 7,
-    "komanda": "Динамо Мх",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 0,
-    "porazheniya": 1,
-    "zabito": 2,
-    "propushcheno": 3,
-    "ochki": 0
-   },
-   {
-    "mesto": 8,
-    "komanda": "Родина",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 0,
-    "porazheniya": 1,
-    "zabito": 0,
-    "propushcheno": 1,
-    "ochki": 0
-   },
-   {
-    "mesto": 9,
-    "komanda": "Ростов",
-    "igry": 1,
-    "pobedy": 0,
-    "nichi": 0,
-    "porazheniya": 1,
-    "zabito": 1,
-    "propushcheno": 4,
-    "ochki": 0
+    "nichi": 5,
+    "porazheniya": 4,
+    "zabito": 9,
+    "propushcheno": 15,
+    "ochki": 5
    }
   ],
   "forma": {
-   "Локомотив": [
+   "ЦСКА": [
     "nichya",
+    "porazh",
+    "porazh",
+    "porazh",
+    "porazh"
+   ],
+   "Балтика": [
+    "pobeda",
+    "porazh",
+    "pobeda",
+    "pobeda",
+    "nichya"
+   ],
+   "Динамо М": [
+    "pobeda",
+    "pobeda",
+    "nichya",
+    "nichya",
+    "pobeda"
+   ],
+   "Крылья Советов": [
+    "porazh",
+    "pobeda",
+    "porazh",
+    "nichya",
+    "pobeda"
+   ],
+   "Акрон": [
+    "porazh",
+    "porazh",
+    "porazh",
+    "porazh",
+    "nichya"
+   ],
+   "Зенит": [
+    "pobeda",
+    "nichya",
+    "porazh",
+    "pobeda",
+    "nichya"
+   ],
+   "Факел": [
+    "porazh",
+    "porazh",
+    "pobeda",
+    "nichya",
+    "nichya"
+   ],
+   "Динамо Мх": [
+    "porazh",
+    "pobeda",
+    "nichya",
+    "porazh",
+    "porazh"
+   ],
+   "Спартак": [
+    "pobeda",
+    "pobeda",
+    "nichya",
+    "nichya",
+    "porazh"
+   ],
+   "Родина": [
+    "pobeda",
+    "porazh",
+    "porazh",
+    "pobeda",
+    "pobeda"
+   ],
+   "Локомотив": [
+    "porazh",
+    "porazh",
+    "pobeda",
+    "pobeda",
     "nichya"
    ],
    "Ахмат": [
@@ -944,48 +1351,33 @@
     "porazh",
     "nichya"
    ],
-   "Спартак": [
-    "pobeda"
-   ],
-   "Факел": [
-    "nichya"
+   "Рубин": [
+    "pobeda",
+    "pobeda",
+    "pobeda",
+    "pobeda",
+    "porazh"
    ],
    "Краснодар": [
-    "pobeda"
-   ],
-   "Ростов": [
-    "porazh"
-   ],
-   "Крылья Советов": [
-    "nichya"
-   ],
-   "Рубин": [
-    "nichya"
-   ],
-   "Динамо Мх": [
-    "porazh"
-   ],
-   "Акрон": [
-    "pobeda"
-   ],
-   "Балтика": [
+    "porazh",
+    "pobeda",
+    "nichya",
     "nichya",
     "pobeda"
    ],
-   "Зенит": [
-    "pobeda"
-   ],
    "Оренбург": [
-    "pobeda"
+    "nichya",
+    "porazh",
+    "porazh",
+    "porazh",
+    "nichya"
    ],
-   "Динамо М": [
-    "pobeda"
-   ],
-   "Родина": [
-    "porazh"
-   ],
-   "ЦСКА": [
-    "porazh"
+   "Ростов": [
+    "pobeda",
+    "nichya",
+    "pobeda",
+    "nichya",
+    "nichya"
    ]
   }
  },
